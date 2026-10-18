@@ -44,7 +44,7 @@ export default [
 				'error',
 				{
 					type: 'attribute',
-					prefix: 'jpr',
+					prefix: 'jeopardy',
 					style: 'camelCase',
 				},
 			],
@@ -52,11 +52,10 @@ export default [
 				'error',
 				{
 					type: 'element',
-					prefix: 'jpr',
+					prefix: 'jeopardy',
 					style: 'kebab-case',
 				},
 			],
-			'@angular-eslint/prefer-on-push-component-change-detection': 'error',
 			'@angular-eslint/prefer-standalone': 'error',
 			'@angular-eslint/prefer-signals': 'error',
 			'@angular-eslint/no-output-on-prefix': 'error',
@@ -65,6 +64,7 @@ export default [
 			'@angular-eslint/no-async-lifecycle-method': 'warn',
 			'@angular-eslint/no-empty-lifecycle-method': 'warn',
 			'@angular-eslint/use-component-selector': 'warn',
+			'@typescript-eslint/consistent-type-definitions': 'type',
 
 			'max-depth': ['warn', 4],
 			'max-lines-per-function': ['warn', { max: 80 }],

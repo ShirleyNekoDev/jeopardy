@@ -1,13 +1,11 @@
-import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
 @Component({
-	selector: 'jpr-root',
+	selector: 'jeopardy-root',
+	template: `
+		<router-outlet />
+	`,
 	imports: [RouterOutlet],
-	templateUrl: './app.html',
-	styleUrl: './app.scss',
-	changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class App {
-	protected readonly title = signal('placeholder-project-name');
-}
+export class JeopardyApp {}

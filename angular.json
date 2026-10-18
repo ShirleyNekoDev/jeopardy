@@ -48,7 +48,7 @@
 			},
 			"root": "",
 			"sourceRoot": "src",
-			"prefix": "jpr",
+			"prefix": "jeopardy",
 			"architect": {
 				"build": {
 					"builder": "@angular/build:application",

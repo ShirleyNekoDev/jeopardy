@@ -1,0 +1,71 @@
+[
+	{
+		"value": 100,
+		"type": "order",
+		"question": "Order these anime by their popularity on MAL (number of people watched):",
+		"entries": ["Naruto", "Sword Art Online", "Death Note", "Jujutsu Kaisen", "No Game No Life", "Naruto: Shippuuden"],
+		"answers": [
+			"2) Death Note",
+			"7) Sword Art Online",
+			"9) Naruto",
+			"10) Jujutsu Kaisen",
+			"15) Naruto: Shippuuden",
+			"21) No Game No Life"
+		]
+	},
+	{
+		"value": 200,
+		"type": "order",
+		"question": "Order these anime by their score on MAL:",
+		"entries": [
+			"Shingeki no Kyojin Season 3 Part 2",
+			"3-gatsu no Lion 2nd Season",
+			"Owarimonogatari 2nd Season",
+			"Steel Ball Run: JoJo no Kimyou na Bouken",
+			"Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+			"Gintama°"
+		],
+		"answers": [
+			"3) Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+			"7) Gintama°",
+			"8) Shingeki no Kyojin Season 3 Part 2",
+			"9) Steel Ball Run: JoJo no Kimyou na Bouken",
+			"26) 3-gatsu no Lion 2nd Season",
+			"28) Owarimonogatari 2nd Season"
+		]
+	},
+	{
+		"value": 300,
+		"type": "order",
+		"question": "Order these anime by their release year (in Japan):",
+		"entries": [
+			"Toaru Kagaku no Railgun T",
+			"Ghost in the Shell: S.A.C. 2nd GIG",
+			"Bungo Stray Dogs 4",
+			"Fate/Zero Season 2",
+			"Boku no Hero Academia 6"
+		],
+		"answers": [
+			"2023 Winter) Bungo Stray Dogs 4",
+			"2022 Fall) Boku no Hero Academia 6",
+			"2020 Winter) Toaru Kagaku no Railgun T",
+			"2012 Spring) Fate/Zero Season 2",
+			"2008 Fall) Kidou Senshi Gundam 00 2nd Season",
+			"2004 Winter) Ghost in the Shell: S.A.C. 2nd GIG"
+		]
+	},
+	{
+		"value": 400,
+		"type": "order",
+		"question": "Order these anime (franchises) by their total number of opening songs (not opening animations, in Japanese broadcast):",
+		"entries": ["Boku no Hero Academia", "Fate", "One Piece", "Detectve Conan", "Attack on Titan", "Code Geass"],
+		"answers": [
+			"6) Code Geass",
+			"8) Attack on Titan",
+			"16) Boku no Hero Academia",
+			"20) Fate",
+			"29) One Piece",
+			"62) Detective Conan"
+		]
+	}
+]
