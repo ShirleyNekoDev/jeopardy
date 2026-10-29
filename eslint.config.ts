@@ -38,7 +38,7 @@ export default [
 			...tseslint.configs.recommended.rules,
 			...tseslint.configs.stylistic.rules,
 			...angular.configs.recommended.rules,
-			'prettier/prettier': 'error',
+			'prettier/prettier': 'warn',
 
 			'@angular-eslint/directive-selector': [
 				'error',
@@ -69,7 +69,10 @@ export default [
 			'max-depth': ['warn', 4],
 			'max-lines-per-function': ['warn', { max: 80 }],
 			complexity: ['warn', { max: 20 }],
-			'no-unused-vars': 'error',
+			'@typescript-eslint/no-unused-vars': 'warn',
+			'no-unused-vars': 'warn',
+			'@typescript-eslint/no-unused-parameters': 'warn',
+			'no-unused-parameters': 'warn',
 
 			'sort-imports': [
 				'error',

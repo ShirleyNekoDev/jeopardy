@@ -1,9 +1,11 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 @Component({
 	template: `
 		<h1>Jeopardy</h1>
+		<a [routerLink]="['game', 'anime-jeopardy-shirley-1']">Shirley Jeopardy 1</a>
 	`,
-	imports: [],
+	imports: [RouterLink],
 })
 export class GameSelectPage {}

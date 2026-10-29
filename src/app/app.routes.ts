@@ -8,9 +8,5 @@ export const ROUTES: Routes = [
 		component: GameSelectPage,
 		title: 'Select Jeopardy Quiz',
 	},
-	{
-		path: 'game/:id',
-		component: GameQuizPage,
-		resources: GameQuizPage.LOADER,
-	},
+	GameQuizPage.ROUTE,
 ];

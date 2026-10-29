@@ -5,8 +5,7 @@ export type Quiz = {
 };
 
 export type Category = {
-	name: string;
-	path: string;
+	title: string;
 	questions: Question[];
 };
 

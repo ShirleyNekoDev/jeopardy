@@ -1,4 +1,7 @@
 import { Component, input } from '@angular/core';
+import { ResourceContext, Route } from '@angular/router';
+import { httpResource } from '@angular/common/http';
+
 import { Quiz } from '../../quiz.types';
 import { QuestionsComponent } from './questions/questions.component';
 
@@ -11,7 +14,16 @@ import { QuestionsComponent } from './questions/questions.component';
 	imports: [QuestionsComponent],
 })
 export class GameQuizPage {
-	readonly game = input.required<Quiz>();
+	static LOADER = (ctx: ResourceContext) => {
+		return {
+			game: httpResource<Quiz>(() => `/${encodeURIComponent(ctx.params()['gameID'])}/quiz.json`),
+		};
+	};
+	static ROUTE: Route = {
+		path: 'game/:gameID',
+		component: GameQuizPage,
+		resources: GameQuizPage.LOADER,
+	};
 
-	static LOADER = () => {};
+	readonly game = input.required<Quiz>();
 }
