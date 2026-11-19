@@ -10,7 +10,8 @@
 		"lint:fix": "ng lint --fix && stylelint \"src/**/*.{css,scss}\" --fix && markdownlint-cli2 --fix",
 		"lint:dist": "stylelint --config stylelint.dist.config.ts \"dist/**/*.css\"",
 		"format": "prettier . --write",
-		"format:check": "prettier . --check"
+		"format:check": "prettier . --check",
+		"check": "pnpm audit && pnpm format:check && pnpm lint && pnpm build && pnpm lint:dist"
 	},
 	"private": true,
 	"packageManager": "pnpm@12.21.0",

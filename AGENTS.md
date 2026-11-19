@@ -52,3 +52,8 @@ You are an expert in TypeScript, Angular, and scalable web application developme
 - Design services around a single responsibility
 - Use the `providedIn: 'root'` option for singleton services
 - Use the `inject()` function instead of constructor injection
+
+## Project checks
+
+- Run `pnpm check` to run the dependency audit, formatting check, ESLint, Stylelint, Markdown lint, production build, and compiled CSS browser-support check.
+- Plain CSS is preferred; use Sass only when Sass-specific features are needed.
