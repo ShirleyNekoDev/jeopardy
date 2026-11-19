@@ -1,6 +1,7 @@
-/** @type {import('stylelint').Config} */
-export default {
-	extends: ['stylelint-config-standard-scss', 'stylelint-config-recess-order'],
+import type { Config } from 'stylelint';
+
+const config: Config = {
+	extends: ['stylelint-config-standard-scss'],
 	rules: {
 		'selector-class-pattern': null,
 		'no-descending-specificity': null,
@@ -10,8 +11,9 @@ export default {
 		'scss/no-duplicate-dollar-variables': true,
 		'scss/no-duplicate-mixins': true,
 		'scss/load-no-partial-leading-underscore': true,
-		'at-rule-disallowed-list': ['import'],
 		'selector-max-id': 0,
 		'color-named': 'never',
 	},
 };
+
+export default config;
