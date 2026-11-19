@@ -2,10 +2,11 @@ import { Component, input } from '@angular/core';
 import { ResourceContext, Route } from '@angular/router';
 import { httpResource } from '@angular/common/http';
 
-import { Quiz } from '../../quiz.types';
 import { QuestionsComponent } from './questions/questions.component';
+import { Quiz } from '../../quiz.types';
 
 @Component({
+	selector: 'jeopardy-game-quiz-page',
 	template: `
 		<h1>{{ game().title }}</h1>
 		<p>{{ game().description }}</p>

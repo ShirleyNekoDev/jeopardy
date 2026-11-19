@@ -1,6 +1,6 @@
-import { Component, inject, Injector, input } from '@angular/core';
-import { Category } from '../../../quiz.types';
 import { CdkConnectedOverlay, createBlockScrollStrategy, createGlobalPositionStrategy } from '@angular/cdk/overlay';
+import { Component, Injector, inject, input } from '@angular/core';
+import { Category } from '../../../quiz.types';
 
 @Component({
 	selector: 'jeopardy-questions',
