@@ -1,0 +1,46 @@
+{
+	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+	"extends": ["config:recommended"],
+	"packageRules": [
+		{
+			"groupName": "Angular",
+			"matchPackageNames": [
+				"@angular/cdk",
+				"@angular/common",
+				"@angular/compiler",
+				"@angular/compiler-cli",
+				"@angular/core",
+				"@angular/forms",
+				"@angular/platform-browser",
+				"@angular/router"
+			]
+		},
+		{
+			"groupName": "Angular CLI + build",
+			"matchPackageNames": ["@angular/build", "@angular/cli"]
+		},
+		{
+			"groupName": "angular-eslint",
+			"matchPackageNames": ["angular-eslint", "@angular-eslint/builder"]
+		},
+		{
+			"groupName": "ESLint",
+			"matchPackageNames": [
+				"eslint",
+				"@eslint/js",
+				"typescript-eslint",
+				"eslint-config-prettier",
+				"eslint-plugin-prettier"
+			]
+		},
+		{
+			"groupName": "Stylelint",
+			"matchPackageNames": ["stylelint", "stylelint-config-standard-scss", "stylelint-no-unsupported-browser-features"]
+		},
+		{
+			"matchPackageNames": ["node"],
+			"versioning": "node",
+			"groupName": "Node.js"
+		}
+	]
+}
