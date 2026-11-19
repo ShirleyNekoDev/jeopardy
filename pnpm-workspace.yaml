@@ -4,4 +4,8 @@ allowBuilds:
   lmdb: true
   msgpackr-extract: true
 overrides:
+  fast-uri@>=3.0.0 <3.1.9: ^3.1.9
+  minimatch@>=7.0.0 <11.0.1: ^11.0.1
   katex@<0.18.2: ^0.18.2
+  # 1.2.7 rejects the @emnapi alpha version shipped with the build toolchain.
+  '@napi-rs/wasm-runtime': 1.2.5

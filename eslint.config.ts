@@ -1,18 +1,15 @@
-import * as angular from '@angular-eslint/eslint-plugin';
-import * as angularTemplate from '@angular-eslint/eslint-plugin-template';
-import * as tseslint from '@typescript-eslint/eslint-plugin';
-import tsParser from '@typescript-eslint/parser';
-import angularTemplateParser from '@angular-eslint/template-parser';
+import * as angular from 'angular-eslint';
+import js from '@eslint/js';
 import prettierConfig from 'eslint-config-prettier';
 import prettierPlugin from 'eslint-plugin-prettier';
+import tseslint from 'typescript-eslint';
 
-export default [
+export default tseslint.config(
 	{
 		ignores: [
 			'dist/',
 			'out-tsc/',
 			'node_modules/',
-			'**/*.js',
 			'eslint.config.ts',
 			'src/environments/*.ts',
 			'*.generated.ts',
@@ -22,24 +19,22 @@ export default [
 	},
 	{
 		files: ['**/*.ts'],
+		extends: [
+			js.configs.recommended,
+			...tseslint.configs.recommended,
+			...tseslint.configs.stylistic,
+			...angular.configs.tsRecommended,
+		],
 		languageOptions: {
-			parser: tsParser,
 			parserOptions: {
 				project: './tsconfig.eslint.json',
 				tsconfigRootDir: import.meta.dirname,
 			},
 		},
-		plugins: {
-			'@angular-eslint': angular,
-			'@typescript-eslint': tseslint,
-			prettier: prettierPlugin,
-		},
+		plugins: { prettier: prettierPlugin },
+		processor: angular.processInlineTemplates,
 		rules: {
-			...tseslint.configs.recommended.rules,
-			...tseslint.configs.stylistic.rules,
-			...angular.configs.recommended.rules,
 			'prettier/prettier': 'warn',
-
 			'@angular-eslint/directive-selector': [
 				'error',
 				{
@@ -64,16 +59,7 @@ export default [
 			'@angular-eslint/no-async-lifecycle-method': 'warn',
 			'@angular-eslint/no-empty-lifecycle-method': 'warn',
 			'@angular-eslint/use-component-selector': 'warn',
-			'@typescript-eslint/consistent-type-definitions': 'type',
-
-			'max-depth': ['warn', 4],
-			'max-lines-per-function': ['warn', { max: 80 }],
-			complexity: ['warn', { max: 20 }],
-			'@typescript-eslint/no-unused-vars': 'warn',
-			'no-unused-vars': 'warn',
-			'@typescript-eslint/no-unused-parameters': 'warn',
-			'no-unused-parameters': 'warn',
-
+			'@typescript-eslint/consistent-type-definitions': ['error', 'type'],
 			'sort-imports': [
 				'error',
 				{
@@ -84,31 +70,25 @@ export default [
 					allowSeparatedGroups: true,
 				},
 			],
+			'max-depth': ['warn', 4],
+			'max-lines-per-function': ['warn', { max: 80 }],
+			complexity: ['warn', { max: 20 }],
+			'@typescript-eslint/no-unused-vars': ['warn', { args: 'all', ignoreRestSiblings: true }],
 		},
 	},
-
 	{
 		files: ['**/*.html'],
-		languageOptions: {
-			parser: angularTemplateParser,
-		},
-		plugins: {
-			'@angular-eslint/template': angularTemplate,
-		},
+		extends: [...angular.configs.templateRecommended, ...angular.configs.templateAccessibility],
 		rules: {
-			...angularTemplate.configs.recommended.rules,
-			...angularTemplate.configs.accessibility.rules,
-
 			'@angular-eslint/template/cyclomatic-complexity': ['warn', { maxComplexity: 5 }],
-
 			'@angular-eslint/template/prefer-control-flow': 'error',
 			'@angular-eslint/template/no-negated-async': 'error',
 			'@angular-eslint/template/banana-in-box': 'error',
-			'@angular-eslint/template/no-call-expression': 'warn',
+			// Template signal reads are cheap and automatically tracked.
+			'@angular-eslint/template/no-call-expression': 'off',
 			'@angular-eslint/template/no-duplicate-attributes': 'error',
 			'@angular-eslint/template/eqeqeq': 'error',
 		},
 	},
-
-	prettierConfig,
-];
+	prettierConfig
+);
