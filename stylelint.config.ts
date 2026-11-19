@@ -2,6 +2,7 @@ import type { Config } from 'stylelint';
 
 const config: Config = {
 	extends: ['stylelint-config-standard-scss'],
+	plugins: ['./tools/stylelint-prefer-css.ts'],
 	rules: {
 		'selector-class-pattern': null,
 		'no-descending-specificity': null,
@@ -14,6 +15,15 @@ const config: Config = {
 		'selector-max-id': 0,
 		'color-named': 'never',
 	},
+	overrides: [
+		{
+			files: ['**/*.scss'],
+			rules: {
+				'at-rule-disallowed-list': ['import'],
+				'local/prefer-css-over-featureless-scss': true,
+			},
+		},
+	],
 };
 
 export default config;
