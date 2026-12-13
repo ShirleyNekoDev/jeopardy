@@ -1,30 +1,42 @@
-import { Component, input } from '@angular/core';
-import { ResourceContext, Route } from '@angular/router';
-import { httpResource } from '@angular/common/http';
+import { Component, effect, inject, input } from '@angular/core';
+import { Route } from '@angular/router';
 
-import { QuestionsComponent } from './questions/questions.component';
-import { Quiz } from '../../quiz.types';
+import { BoardComponent } from './board.component';
+import { QuestionOverlayService } from './questions/question.overlay.service';
+import { QuizStore } from './state/game.store';
 
 @Component({
 	selector: 'jeopardy-game-quiz-page',
+	imports: [BoardComponent],
 	template: `
-		<h1>{{ game().title }}</h1>
-		<p>{{ game().description }}</p>
-		<jeopardy-questions [categories]="game().categories" />
+		@switch (quizStore.status()) {
+			@case ('loading') {
+				<p role="status">Loading quiz...</p>
+			}
+			@case ('error') {
+				<section role="alert">
+					<h1>Quiz could not be loaded</h1>
+					<p>{{ quizStore.error() }}</p>
+				</section>
+			}
+			@case ('loaded') {
+				@if (quizStore.activeQuiz()!.quiz; as quiz) {
+					<h1>{{ quiz.title }}</h1>
+					<p>{{ quiz.description }}</p>
+					<jeopardy-board />
+				}
+			}
+		}
 	`,
-	imports: [QuestionsComponent],
 })
 export class GameQuizPage {
-	static LOADER = (ctx: ResourceContext) => {
-		return {
-			game: httpResource<Quiz>(() => `/${encodeURIComponent(ctx.params()['gameID'])}/quiz.json`),
-		};
-	};
 	static ROUTE: Route = {
-		path: 'game/:gameID',
+		path: 'game/:quizId',
 		component: GameQuizPage,
-		resources: GameQuizPage.LOADER,
+		providers: [QuizStore, QuestionOverlayService],
 	};
 
-	readonly game = input.required<Quiz>();
+	readonly quizId = input.required<string>();
+	readonly quizStore = inject(QuizStore);
+	private readonly loadQuiz = effect(() => this.quizStore.load(this.quizId()));
 }

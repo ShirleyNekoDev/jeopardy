@@ -1,6 +1,7 @@
+import { Routes } from '@angular/router';
+
 import { GameQuizPage } from './pages/game/quiz.page';
 import { GameSelectPage } from './pages/game-select.page';
-import { Routes } from '@angular/router';
 
 export const ROUTES: Routes = [
 	{
