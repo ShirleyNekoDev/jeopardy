@@ -4,6 +4,7 @@
 	"categories": [
 		{
 			"title": "🎨",
+			"path": "colors",
 			"questions": [
 				{
 					"value": 100,
@@ -11,38 +12,44 @@
 					"question": "State the hair colors of the female cast of Mushoku Tensei: Jobless Reincarnation:",
 					"entries": [
 						{
-							"text": "Roxy Migurdia",
-							"image": "roxy.sw.jpg"
+							"entry": {
+								"text": "Roxy Migurdia",
+								"image": "roxy.sw.jpg"
+							},
+							"answer": {
+								"text": "Roxy Migurdia = blue",
+								"image": "mushoku/roxy.jpg"
+							}
 						},
 						{
-							"text": "Eris Boreas Greyrat",
-							"image": "eris.sw.jpg"
+							"entry": {
+								"text": "Eris Boreas Greyrat",
+								"image": "eris.sw.jpg"
+							},
+							"answer": {
+								"text": "Eris Boreas Greyrat = red",
+								"image": "mushoku/eris.jpg"
+							}
 						},
 						{
-							"text": "Sylphiette",
-							"image": "sylphi.sw.jpg"
+							"entry": {
+								"text": "Sylphiette",
+								"image": "sylphi.sw.jpg"
+							},
+							"answer": {
+								"text": "Sylphiette = green/white",
+								"image": "mushoku/sylphi.jpg"
+							}
 						},
 						{
-							"text": "Ghislaine Dedoldia",
-							"image": "ghislaine.sw.jpg"
-						}
-					],
-					"answer": [
-						{
-							"text": "Roxy Migurdia = blue",
-							"image": "mushoku/roxy.jpg"
-						},
-						{
-							"text": "Eris Boreas Greyrat = red",
-							"image": "mushoku/eris.jpg"
-						},
-						{
-							"text": "Sylphiette = green/white",
-							"image": "mushoku/sylphi.jpg"
-						},
-						{
-							"text": "Ghislaine Dedoldia = gray",
-							"image": "mushoku/ghislaine.jpg"
+							"entry": {
+								"text": "Ghislaine Dedoldia",
+								"image": "ghislaine.sw.jpg"
+							},
+							"answer": {
+								"text": "Ghislaine Dedoldia = gray",
+								"image": "mushoku/ghislaine.jpg"
+							}
 						}
 					]
 				},
@@ -52,46 +59,54 @@
 					"question": "State the hair colors of the female cast of The Quintessential Quintuplets:",
 					"entries": [
 						{
-							"text": "Ichika Nakano",
-							"image": "quintessential/ichika.sw.jpg"
+							"entry": {
+								"text": "Ichika Nakano",
+								"image": "quintessential/ichika.sw.jpg"
+							},
+							"answer": {
+								"text": "Ichika Nakano = light pink",
+								"image": "quintessential/ichika.jpg"
+							}
 						},
 						{
-							"text": "Nino Nakano",
-							"image": "quintessential/nino.sw.jpg"
+							"entry": {
+								"text": "Nino Nakano",
+								"image": "quintessential/nino.sw.jpg"
+							},
+							"answer": {
+								"text": "Nino Nakano = salmon pink",
+								"image": "quintessential/nino.jpg"
+							}
 						},
 						{
-							"text": "Miku Nakano",
-							"image": "quintessential/miku.sw.jpg"
+							"entry": {
+								"text": "Miku Nakano",
+								"image": "quintessential/miku.sw.jpg"
+							},
+							"answer": {
+								"text": "Miku Nakano = brown",
+								"image": "quintessential/miku.jpg"
+							}
 						},
 						{
-							"text": "Yotsuba Nakano",
-							"image": "quintessential/yotsuba.sw.jpg"
+							"entry": {
+								"text": "Yotsuba Nakano",
+								"image": "quintessential/yotsuba.sw.jpg"
+							},
+							"answer": {
+								"text": "Yotsuba Nakano = orange",
+								"image": "quintessential/yotsuba.jpg"
+							}
 						},
 						{
-							"text": "Itsuki Nakano",
-							"image": "quintessential/itsuki.sw.jpg"
-						}
-					],
-					"answer": [
-						{
-							"text": "Ichika Nakano = light pink",
-							"image": "quintessential/ichika.jpg"
-						},
-						{
-							"text": "Nino Nakano = salmon pink",
-							"image": "quintessential/nino.jpg"
-						},
-						{
-							"text": "Miku Nakano = brown",
-							"image": "quintessential/miku.jpg"
-						},
-						{
-							"text": "Yotsuba Nakano = orange",
-							"image": "quintessential/yotsuba.jpg"
-						},
-						{
-							"text": "Itsuki Nakano = red",
-							"image": "quintessential/itsuki.jpg"
+							"entry": {
+								"text": "Itsuki Nakano",
+								"image": "quintessential/itsuki.sw.jpg"
+							},
+							"answer": {
+								"text": "Itsuki Nakano = red",
+								"image": "quintessential/itsuki.jpg"
+							}
 						}
 					]
 				},
@@ -101,54 +116,64 @@
 					"question": "State the hair colors of the female cast of Gushing over Magical Girls:",
 					"entries": [
 						{
-							"text": "Utena Hiiragi",
-							"image": "utena.sw.jpg"
+							"entry": {
+								"text": "Utena Hiiragi",
+								"image": "utena.bw.webp"
+							},
+							"answer": {
+								"text": "Utena Hiiragi = purple",
+								"image": "utena.webp"
+							}
 						},
 						{
-							"text": "Kiwi Araga",
-							"image": "kiwi.sw.jpg"
+							"entry": {
+								"text": "Kiwi Araga",
+								"image": "kiwi.bw.webp"
+							},
+							"answer": {
+								"text": "Kiwi Araga = ash blonde",
+								"image": "kiwi.webp"
+							}
 						},
 						{
-							"text": "Korisu Morino",
-							"image": "korisu.sw.jpg"
+							"entry": {
+								"text": "Korisu Morino",
+								"image": "korisu.bw.webp"
+							},
+							"answer": {
+								"text": "Korisu Morino = blonde",
+								"image": "korisu.webp"
+							}
 						},
 						{
-							"text": "Sayo Minakami",
-							"image": "sayo.sw.jpg"
+							"entry": {
+								"text": "Sayo Minakami",
+								"image": "sayo.bw.webp"
+							},
+							"answer": {
+								"text": "Sayo Minakami = teal",
+								"image": "sayo.webp"
+							}
 						},
 						{
-							"text": "Kaoruko Tenkawa",
-							"image": "kaoruko.sw.jpg"
+							"entry": {
+								"text": "Kaoruko Tenkawa",
+								"image": "kaoruko.bw.webp"
+							},
+							"answer": {
+								"text": "Kaoruko Tenkawa = blonde",
+								"image": "kaoruko.webp"
+							}
 						},
 						{
-							"text": "Haruka Hanabishi",
-							"image": "haruka.sw.jpg"
-						}
-					],
-					"answer": [
-						{
-							"text": "Utena Hiiragi = purple",
-							"image": "utena.webp"
-						},
-						{
-							"text": "Kiwi Araga = ash blonde",
-							"image": "kiwi.webp"
-						},
-						{
-							"text": "Korisu Morino = blonde",
-							"image": "korisu.webp"
-						},
-						{
-							"text": "Sayo Minakami = teal",
-							"image": "sayo.webp"
-						},
-						{
-							"text": "Kaoruko Tenkawa = blonde",
-							"image": "kaoruko.webp"
-						},
-						{
-							"text": "Haruka Hanabishi = pink",
-							"image": "haruka.webp"
+							"entry": {
+								"text": "Haruka Hanabishi",
+								"image": "haruka.bw.webp"
+							},
+							"answer": {
+								"text": "Haruka Hanabishi = pink",
+								"image": "haruka.webp"
+							}
 						}
 					]
 				},
@@ -158,54 +183,64 @@
 					"question": "State the hair colors of the female cast of Sailor Moon:",
 					"entries": [
 						{
-							"text": "Usagi Tsukino",
-							"image": "moon.sw.webp"
+							"entry": {
+								"text": "Usagi Tsukino",
+								"image": "moon.sw.webp"
+							},
+							"answer": {
+								"text": "Usagi Tsukino / Sailor Moon = blonde",
+								"image": "moon.webp"
+							}
 						},
 						{
-							"text": "Ami Mizuno",
-							"image": "mercury.sw.webp"
+							"entry": {
+								"text": "Ami Mizuno",
+								"image": "mercury.sw.webp"
+							},
+							"answer": {
+								"text": "Ami Mizuno / Sailor Mercury = dark blue",
+								"image": "mercury.webp"
+							}
 						},
 						{
-							"text": "Rei Hino",
-							"image": "mars.sw.webp"
+							"entry": {
+								"text": "Rei Hino",
+								"image": "mars.sw.webp"
+							},
+							"answer": {
+								"text": "Rei Hino / Sailor Mars = black",
+								"image": "mars.webp"
+							}
 						},
 						{
-							"text": "Makoto Kino",
-							"image": "jupiter.sw.webp"
+							"entry": {
+								"text": "Makoto Kino",
+								"image": "jupiter.sw.webp"
+							},
+							"answer": {
+								"text": "Makoto Kino / Sailor Jupiter = chestnut brown",
+								"image": "jupiter.webp"
+							}
 						},
 						{
-							"text": "Haruka Tenou",
-							"image": "uranus.sw.webp"
+							"entry": {
+								"text": "Haruka Tenou",
+								"image": "uranus.sw.webp"
+							},
+							"answer": {
+								"text": "Haruka Tenou / Sailor Uranus = pale tan",
+								"image": "uranus.webp"
+							}
 						},
 						{
-							"text": "Michiru Kaiou",
-							"image": "neptune.sw.webp"
-						}
-					],
-					"answer": [
-						{
-							"text": "Usagi Tsukino / Sailor Moon = blonde",
-							"image": "moon.webp"
-						},
-						{
-							"text": "Ami Mizuno / Sailor Mercury = dark blue",
-							"image": "mercury.webp"
-						},
-						{
-							"text": "Rei Hino / Sailor Mars = black",
-							"image": "mars.webp"
-						},
-						{
-							"text": "Makoto Kino / Sailor Jupiter = chestnut brown",
-							"image": "jupiter.webp"
-						},
-						{
-							"text": "Haruka Tenou / Sailor Uranus = pale tan",
-							"image": "uranus.webp"
-						},
-						{
-							"text": "Michiru Kaiou / Sailor Neptune = teal",
-							"image": "neptune.webp"
+							"entry": {
+								"text": "Michiru Kaiou",
+								"image": "neptune.sw.webp"
+							},
+							"answer": {
+								"text": "Michiru Kaiou / Sailor Neptune = teal",
+								"image": "neptune.webp"
+							}
 						}
 					]
 				},
@@ -215,38 +250,44 @@
 					"question": "State the hair and eye colors of the female anime cast of Rent-a-Girlfriend:",
 					"entries": [
 						{
-							"text": "Chizuru Ichinose",
-							"image": "chizuru.sw.webp"
+							"entry": {
+								"text": "Chizuru Ichinose",
+								"image": "chizuru.sw.webp"
+							},
+							"answer": {
+								"text": "Chizuru Ichinose = brown / brown",
+								"image": "chizuru.webp"
+							}
 						},
 						{
-							"text": "Mami Nanami",
-							"image": "mami.sw.webp"
+							"entry": {
+								"text": "Mami Nanami",
+								"image": "mami.sw.webp"
+							},
+							"answer": {
+								"text": "Mami Nanami = blonde / blue",
+								"image": "mami.webp"
+							}
 						},
 						{
-							"text": "Ruka Sarashina",
-							"image": "ruka.sw.webp"
+							"entry": {
+								"text": "Ruka Sarashina",
+								"image": "ruka.sw.webp"
+							},
+							"answer": {
+								"text": "Ruka Sarashina = black / blue",
+								"image": "ruka.webp"
+							}
 						},
 						{
-							"text": "Sumi Sakurasawa",
-							"image": "sumi.sw.webp"
-						}
-					],
-					"answer": [
-						{
-							"text": "Chizuru Ichinose = brown / brown",
-							"image": "chizuru.webp"
-						},
-						{
-							"text": "Mami Nanami = blonde / blue",
-							"image": "mami.webp"
-						},
-						{
-							"text": "Ruka Sarashina = black / blue",
-							"image": "ruka.webp"
-						},
-						{
-							"text": "Sumi Sakurasawa = pink / red",
-							"image": "sumi.webp"
+							"entry": {
+								"text": "Sumi Sakurasawa",
+								"image": "sumi.sw.webp"
+							},
+							"answer": {
+								"text": "Sumi Sakurasawa = pink / red",
+								"image": "sumi.webp"
+							}
 						}
 					]
 				}
@@ -254,26 +295,61 @@
 		},
 		{
 			"title": "💕",
+			"path": "romance",
 			"questions": [
 				{
 					"value": 100,
 					"type": "order",
 					"question": "Order these anime by their number of episodes until the main couple gets together officially:",
 					"entries": [
-						"Inuyasha",
-						"Detective Conan",
-						"Naruto",
-						"Fullmetal Alchemist: Brotherhood",
-						"TONIKAWA: Over the Moon for You",
-						"Eureka Seven"
-					],
-					"answers": [
-						"1) TONIKAWA: Over the Moon for You",
-						"50) Eureka Seven",
-						"64) Fullmetal Alchemist: Brotherhood",
-						"193) Inuyasha",
-						"493) Naruto",
-						"927) Detective Conan"
+						{
+							"entry": {
+								"text": "Inuyasha"
+							},
+							"target": {
+								"text": "193) Inuyasha"
+							}
+						},
+						{
+							"entry": {
+								"text": "Detective Conan"
+							},
+							"target": {
+								"text": "927) Detective Conan"
+							}
+						},
+						{
+							"entry": {
+								"text": "Naruto"
+							},
+							"target": {
+								"text": "493) Naruto"
+							}
+						},
+						{
+							"entry": {
+								"text": "Fullmetal Alchemist: Brotherhood"
+							},
+							"target": {
+								"text": "64) Fullmetal Alchemist: Brotherhood"
+							}
+						},
+						{
+							"entry": {
+								"text": "TONIKAWA: Over the Moon for You"
+							},
+							"target": {
+								"text": "1) TONIKAWA: Over the Moon for You"
+							}
+						},
+						{
+							"entry": {
+								"text": "Eureka Seven"
+							},
+							"target": {
+								"text": "50) Eureka Seven"
+							}
+						}
 					]
 				},
 				{
@@ -281,46 +357,115 @@
 					"type": "order",
 					"question": "Order these anime by their harem size in the first season:",
 					"entries": [
-						"Trinity Seven",
-						"GATE",
-						"Negima!?",
-						"Love Hina",
-						"The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You",
-						"Ranma ½"
-					],
-					"answers": [
-						"3) Ranma ½",
-						"4) GATE",
-						"6) Love Hina",
-						"7) Trinity Seven",
-						"31) Negima!?",
-						"100) The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You"
+						{
+							"entry": {
+								"text": "Trinity Seven"
+							},
+							"target": {
+								"text": "7) Trinity Seven"
+							}
+						},
+						{
+							"entry": {
+								"text": "GATE"
+							},
+							"target": {
+								"text": "4) GATE"
+							}
+						},
+						{
+							"entry": {
+								"text": "Negima!?"
+							},
+							"target": {
+								"text": "31) Negima!?"
+							}
+						},
+						{
+							"entry": {
+								"text": "Love Hina"
+							},
+							"target": {
+								"text": "6) Love Hina"
+							}
+						},
+						{
+							"entry": {
+								"text": "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You"
+							},
+							"target": {
+								"text": "100) The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You"
+							}
+						},
+						{
+							"entry": {
+								"text": "Ranma ½"
+							},
+							"target": {
+								"text": "3) Ranma ½"
+							}
+						}
 					]
 				}
 			]
 		},
 		{
 			"title": "📊",
+			"path": "stats",
 			"questions": [
 				{
 					"value": 100,
 					"type": "order",
 					"question": "Order these anime by their popularity on MAL (number of people watched):",
 					"entries": [
-						"Naruto",
-						"Sword Art Online",
-						"Death Note",
-						"Jujutsu Kaisen",
-						"No Game No Life",
-						"Naruto: Shippuuden"
-					],
-					"answers": [
-						"2) Death Note",
-						"7) Sword Art Online",
-						"9) Naruto",
-						"10) Jujutsu Kaisen",
-						"15) Naruto: Shippuuden",
-						"21) No Game No Life"
+						{
+							"entry": {
+								"text": "Naruto"
+							},
+							"target": {
+								"text": "9) Naruto"
+							}
+						},
+						{
+							"entry": {
+								"text": "Sword Art Online"
+							},
+							"target": {
+								"text": "7) Sword Art Online"
+							}
+						},
+						{
+							"entry": {
+								"text": "Death Note"
+							},
+							"target": {
+								"text": "2) Death Note"
+							}
+						},
+						{
+							"entry": {
+								"text": "Jujutsu Kaisen"
+							},
+							"target": {
+								"text": "10) Jujutsu Kaisen"
+							}
+						},
+						{
+							"entry": {
+								"text": "No Game No Life"
+							},
+							"target": {
+								"text": "21) No Game No Life"
+							}
+						},
+						{
+							"entry": {
+								"text": "Naruto: Shippuuden"
+							},
+							"target": {
+								"text": "15) Naruto: Shippuuden"
+							}
+						}
 					]
 				},
 				{
@@ -328,20 +473,54 @@
 					"type": "order",
 					"question": "Order these anime by their score on MAL:",
 					"entries": [
-						"Shingeki no Kyojin Season 3 Part 2",
-						"3-gatsu no Lion 2nd Season",
-						"Owarimonogatari 2nd Season",
-						"Steel Ball Run: JoJo no Kimyou na Bouken",
-						"Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
-						"Gintama°"
-					],
-					"answers": [
-						"3) Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
-						"7) Gintama°",
-						"8) Shingeki no Kyojin Season 3 Part 2",
-						"9) Steel Ball Run: JoJo no Kimyou na Bouken",
-						"26) 3-gatsu no Lion 2nd Season",
-						"28) Owarimonogatari 2nd Season"
+						{
+							"entry": {
+								"text": "Shingeki no Kyojin Season 3 Part 2"
+							},
+							"target": {
+								"text": "8) Shingeki no Kyojin Season 3 Part 2"
+							}
+						},
+						{
+							"entry": {
+								"text": "3-gatsu no Lion 2nd Season"
+							},
+							"target": {
+								"text": "26) 3-gatsu no Lion 2nd Season"
+							}
+						},
+						{
+							"entry": {
+								"text": "Owarimonogatari 2nd Season"
+							},
+							"target": {
+								"text": "28) Owarimonogatari 2nd Season"
+							}
+						},
+						{
+							"entry": {
+								"text": "Steel Ball Run: JoJo no Kimyou na Bouken"
+							},
+							"target": {
+								"text": "9) Steel Ball Run: JoJo no Kimyou na Bouken"
+							}
+						},
+						{
+							"entry": {
+								"text": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season"
+							},
+							"target": {
+								"text": "3) Re:Zero kara Hajimeru Isekai Seikatsu 4th Season"
+							}
+						},
+						{
+							"entry": {
+								"text": "Gintama°"
+							},
+							"target": {
+								"text": "7) Gintama°"
+							}
+						}
 					]
 				},
 				{
@@ -349,43 +528,121 @@
 					"type": "order",
 					"question": "Order these anime by their release year (in Japan):",
 					"entries": [
-						"Toaru Kagaku no Railgun T",
-						"Ghost in the Shell: S.A.C. 2nd GIG",
-						"Bungo Stray Dogs 4",
-						"Fate/Zero Season 2",
-						"Boku no Hero Academia 6"
-					],
-					"answers": [
-						"2023 Winter) Bungo Stray Dogs 4",
-						"2022 Fall) Boku no Hero Academia 6",
-						"2020 Winter) Toaru Kagaku no Railgun T",
-						"2012 Spring) Fate/Zero Season 2",
-						"2008 Fall) Kidou Senshi Gundam 00 2nd Season",
-						"2004 Winter) Ghost in the Shell: S.A.C. 2nd GIG"
+						{
+							"entry": {
+								"text": "Toaru Kagaku no Railgun T"
+							},
+							"target": {
+								"text": "2020 Winter) Toaru Kagaku no Railgun T"
+							}
+						},
+						{
+							"entry": {
+								"text": "Ghost in the Shell: S.A.C. 2nd GIG"
+							},
+							"target": {
+								"text": "2004 Winter) Ghost in the Shell: S.A.C. 2nd GIG"
+							}
+						},
+						{
+							"entry": {
+								"text": "Bungo Stray Dogs 4"
+							},
+							"target": {
+								"text": "2023 Winter) Bungo Stray Dogs 4"
+							}
+						},
+						{
+							"entry": {
+								"text": "Fate/Zero Season 2"
+							},
+							"target": {
+								"text": "2012 Spring) Fate/Zero Season 2"
+							}
+						},
+						{
+							"entry": {
+								"text": "Boku no Hero Academia 6"
+							},
+							"target": {
+								"text": "2022 Fall) Boku no Hero Academia 6"
+							}
+						},
+						{
+							"entry": {
+								"text": "Kidou Senshi Gundam 00 2nd Season"
+							},
+							"target": {
+								"text": "2008 Fall) Kidou Senshi Gundam 00 2nd Season"
+							}
+						}
 					]
 				},
 				{
 					"value": 400,
 					"type": "order",
 					"question": "Order these anime (franchises) by their total number of opening songs (not opening animations, in Japanese broadcast):",
-					"entries": ["Boku no Hero Academia", "Fate", "One Piece", "Detectve Conan", "Attack on Titan", "Code Geass"],
-					"answers": [
-						"6) Code Geass",
-						"8) Attack on Titan",
-						"16) Boku no Hero Academia",
-						"20) Fate",
-						"29) One Piece",
-						"62) Detective Conan"
+					"entries": [
+						{
+							"entry": {
+								"text": "Boku no Hero Academia"
+							},
+							"target": {
+								"text": "16) Boku no Hero Academia"
+							}
+						},
+						{
+							"entry": {
+								"text": "Fate"
+							},
+							"target": {
+								"text": "20) Fate"
+							}
+						},
+						{
+							"entry": {
+								"text": "One Piece"
+							},
+							"target": {
+								"text": "29) One Piece"
+							}
+						},
+						{
+							"entry": {
+								"text": "Detectve Conan"
+							},
+							"target": {
+								"text": "62) Detective Conan"
+							}
+						},
+						{
+							"entry": {
+								"text": "Attack on Titan"
+							},
+							"target": {
+								"text": "8) Attack on Titan"
+							}
+						},
+						{
+							"entry": {
+								"text": "Code Geass"
+							},
+							"target": {
+								"text": "6) Code Geass"
+							}
+						}
 					]
 				}
 			]
 		},
 		{
 			"title": "📍",
+			"path": "locations",
 			"questions": []
 		},
 		{
 			"title": "todo",
+			"path": "idk",
 			"questions": [
 				{
 					"value": 100,
