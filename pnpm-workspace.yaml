@@ -10,3 +10,6 @@ overrides:
   katex@<0.18.2: ^0.18.2
   # 1.2.7 rejects the @emnapi alpha version shipped with the build toolchain.
   '@napi-rs/wasm-runtime': 1.2.5
+  cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
+  css-what@>=2.0.0 <8.1.0: ^8.1.0
+  minimatch@>=11.0.6 <=11.0.9: ^11.0.10

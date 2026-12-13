@@ -2,6 +2,7 @@ import * as angular from 'angular-eslint';
 import js from '@eslint/js';
 import prettierConfig from 'eslint-config-prettier';
 import prettierPlugin from 'eslint-plugin-prettier';
+import simpleImportSort from 'eslint-plugin-simple-import-sort';
 import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
@@ -31,7 +32,10 @@ export default tseslint.config(
 				tsconfigRootDir: import.meta.dirname,
 			},
 		},
-		plugins: { prettier: prettierPlugin },
+		plugins: {
+			prettier: prettierPlugin,
+			'simple-import-sort': simpleImportSort,
+		},
 		processor: angular.processInlineTemplates,
 		rules: {
 			'prettier/prettier': 'warn',
@@ -58,18 +62,10 @@ export default tseslint.config(
 			'@angular-eslint/use-lifecycle-interface': 'warn',
 			'@angular-eslint/no-async-lifecycle-method': 'warn',
 			'@angular-eslint/no-empty-lifecycle-method': 'warn',
-			'@angular-eslint/use-component-selector': 'warn',
+			'@angular-eslint/use-component-selector': 'off',
 			'@typescript-eslint/consistent-type-definitions': ['error', 'type'],
-			'sort-imports': [
-				'error',
-				{
-					ignoreCase: false,
-					ignoreDeclarationSort: false,
-					ignoreMemberSort: false,
-					memberSyntaxSortOrder: ['none', 'all', 'multiple', 'single'],
-					allowSeparatedGroups: true,
-				},
-			],
+			'simple-import-sort/imports': 'warn',
+			'simple-import-sort/exports': 'warn',
 			'max-depth': ['warn', 4],
 			'max-lines-per-function': ['warn', { max: 80 }],
 			complexity: ['warn', { max: 20 }],
