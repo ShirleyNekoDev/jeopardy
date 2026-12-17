@@ -28,6 +28,7 @@ import { ASSET_PATH } from '../../state/asset.utils';
 			text-align: center;
 			display: block;
 			flex: 0 0 auto;
+			width: 100%;
 		}
 	`,
 	template: `

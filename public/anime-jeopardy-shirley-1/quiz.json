@@ -420,10 +420,10 @@
 					"entries": [
 						{
 							"entry": {
-								"text": "Naruto"
+								"text": "Death Note"
 							},
 							"target": {
-								"text": "9) Naruto"
+								"text": "2)"
 							}
 						},
 						{
@@ -431,15 +431,15 @@
 								"text": "Sword Art Online"
 							},
 							"target": {
-								"text": "7) Sword Art Online"
+								"text": "7)"
 							}
 						},
 						{
 							"entry": {
-								"text": "Death Note"
+								"text": "Naruto"
 							},
 							"target": {
-								"text": "2) Death Note"
+								"text": "9)"
 							}
 						},
 						{
@@ -447,15 +447,7 @@
 								"text": "Jujutsu Kaisen"
 							},
 							"target": {
-								"text": "10) Jujutsu Kaisen"
-							}
-						},
-						{
-							"entry": {
-								"text": "No Game No Life"
-							},
-							"target": {
-								"text": "21) No Game No Life"
+								"text": "10)"
 							}
 						},
 						{
@@ -463,7 +455,15 @@
 								"text": "Naruto: Shippuuden"
 							},
 							"target": {
-								"text": "15) Naruto: Shippuuden"
+								"text": "15)"
+							}
+						},
+						{
+							"entry": {
+								"text": "No Game No Life"
+							},
+							"target": {
+								"text": "21)"
 							}
 						}
 					]

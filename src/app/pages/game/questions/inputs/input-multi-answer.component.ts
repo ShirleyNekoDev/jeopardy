@@ -17,7 +17,7 @@ import { QuestionInput } from './question-input-component.registry';
 		}
 	`,
 	template: `
-		@let key = selectEntry();
+		@let key = shownEntryKey();
 		@for (entry of question().entries; track $index) {
 			<jeopardy-question-entry [entry]="entry[key]" />
 		}
@@ -27,5 +27,5 @@ export class InputMultiAnswerComponent implements QuestionInput<'multi-answer', 
 	readonly question = input.required<MultiAnswerQuestion>();
 	readonly revealAnswer = input.required<boolean>();
 
-	readonly selectEntry = computed<'entry' | 'answer'>(() => (this.revealAnswer() ? 'answer' : 'entry'));
+	readonly shownEntryKey = computed<'entry' | 'answer'>(() => (this.revealAnswer() ? 'answer' : 'entry'));
 }
